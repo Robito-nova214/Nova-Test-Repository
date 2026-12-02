@@ -1,0 +1,8 @@
+Package: nova-hello
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Nova Community
+Description: Nova Repository Hello World test application
+ A simple application for testing NPI package downloads.

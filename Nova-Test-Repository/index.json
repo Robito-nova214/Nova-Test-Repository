@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "repository": "Nova Test Repository",
+  "packages": [
+    {
+      "id": "nova-hello",
+      "name": "Nova Hello World",
+      "version": "1.0.0",
+      "description": "NPI için Hello World test uygulaması.",
+      "platforms": [
+        "debian"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Robito-nova214/Nova-Test-Repository/main/packages/nova-hello_1.0.0_all.deb",
+      "sha256": "1f7112120418f0f08d6fd683adac0f98f66abdb285ec721fcd99f748b287297b"
+    }
+  ]
+}
